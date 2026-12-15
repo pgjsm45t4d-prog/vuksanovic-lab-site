@@ -120,14 +120,22 @@ figcaption a{text-decoration:underline;text-decoration-color:rgba(242,44,147,.45
 
 
 .people-dropdown{position:relative;display:flex;align-items:center;gap:.18rem}
-.people-toggle{display:inline-grid;place-items:center;color:inherit;background:none;border:0;padding:.3rem .2rem;cursor:pointer}
+.people-toggle{display:inline-grid;place-items:center;color:inherit;background:none;border:0;width:28px;min-height:36px;padding:0;cursor:pointer}
 .people-toggle svg{display:block}
+.people-toggle[aria-expanded="true"] svg{transform:rotate(180deg)}
 .people-options[hidden]{display:none}
 .people-options{min-width:215px;position:absolute;top:calc(100% + .65rem);left:0;border:1px solid var(--line);box-shadow:var(--shadow);background:#fff;color:var(--ink);padding:.35rem}
 .nav-links .people-options a{display:block;padding:.55rem .75rem}
 .nav-links .people-options a::after{display:none}
 .people-options a:hover,.people-options a[aria-current="page"]{background:var(--paper);color:var(--navy)}
-@media(max-width:860px){.people-dropdown{display:grid;grid-template-columns:auto 44px;width:100%;gap:.1rem .25rem}.people-dropdown>a{justify-self:start;width:auto}.people-toggle{min-height:38px}.people-options{position:static;grid-column:1/-1;box-shadow:none;margin:0 0 .3rem}}
+@media(max-width:860px){
+ .nav-links.open{max-height:calc(100vh - 68px);max-height:calc(100dvh - 68px);overflow-y:auto}
+ .nav-links.open>*{flex-shrink:0}
+ .people-dropdown{display:grid;grid-template-columns:auto 44px;width:100%;gap:.1rem .25rem}
+ .people-dropdown>a{justify-self:start;width:auto}
+ .people-toggle{width:44px;min-height:44px}
+ .people-options{position:static;grid-column:1/-1;box-shadow:none;margin:0 0 .3rem}
+}
 .member-section{padding-top:130px}
 .member-section .container{max-width:920px}
 .member-heading{color:var(--navy);font-size:clamp(1.95rem,4vw,2.85rem);line-height:1.12;letter-spacing:-.035em;margin:0 0 2.1rem;font-weight:720}
@@ -139,5 +147,5 @@ figcaption a{text-decoration:underline;text-decoration-color:rgba(242,44,147,.45
 .profile h2{font-size:1.25rem;line-height:1.25;letter-spacing:-.018em;font-weight:690;margin:0 0 .5rem}
 .profile-bio{font-size:1rem;line-height:1.6;color:#34363c;margin:0;max-width:68ch}
 .portrait{width:100%;display:block}
-@media(max-width:860px){.member-section{padding-top:112px}}
+@media(max-width:860px){.section.member-section{padding-top:112px}}
 @media(max-width:540px){.section{padding-left:20px;padding-right:20px}.profile.has-photo{grid-template-columns:minmax(0,1fr);gap:.9rem}.profile.has-photo>.portrait{grid-column:1;grid-row:2;width:104px}.member-heading{margin-bottom:1.3rem}}
