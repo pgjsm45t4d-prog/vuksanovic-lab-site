@@ -47,3 +47,23 @@ const observer = 'IntersectionObserver' in window ? new IntersectionObserver(ent
   entries.forEach(entry => { if(entry.isIntersecting){ entry.target.classList.add('visible'); observer.unobserve(entry.target); }});
 },{threshold:.12}) : null;
 document.querySelectorAll('.reveal').forEach(el => observer ? observer.observe(el) : el.classList.add('visible'));
+
+
+const peopleButton = document.querySelector('.people-toggle');
+const peopleOptions = document.querySelector('#people-options');
+if (peopleButton && peopleOptions) {
+  function setPeopleOpen(open) {
+    peopleOptions.hidden = !open;
+    peopleButton.setAttribute('aria-expanded', String(open));
+  }
+  peopleButton.addEventListener('click', () => setPeopleOpen(peopleOptions.hidden));
+  document.addEventListener('click', event => {
+    if (!event.target.closest('.people-dropdown')) setPeopleOpen(false);
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && !peopleOptions.hidden) {
+      setPeopleOpen(false);
+      peopleButton.focus();
+    }
+  });
+}
