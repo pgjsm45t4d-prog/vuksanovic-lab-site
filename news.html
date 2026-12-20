@@ -1,10 +1,37 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="News from the Vuksanovic Lab at Hofstra University."><title>News | Vuksanovic Lab</title><link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=9e01a638f6"><link rel="stylesheet" href="styles.css?v=20261220-1"></head><body>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="News from the Vuksanovic Lab at Hofstra University."><title>News | Vuksanovic Lab</title><link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=9e01a638f6"><link rel="stylesheet" href="styles.css?v=20261220-1">
+<style>
+body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
+main{flex:1;width:100%;padding:clamp(130px,10vw,158px) 28px clamp(64px,7vw,104px)}
+main h1{font-size:clamp(2rem,4vw,3rem);font-weight:740;line-height:1.12;letter-spacing:-.035em;color:var(--navy);margin:0 0 2rem}
+main a{text-decoration:underline;text-decoration-color:var(--magenta);text-underline-offset:4px}
+main a:hover,main a:focus-visible{text-decoration-thickness:2px}
+@media(max-width:860px){main{padding:108px 18px 56px}main h1{margin-bottom:1.5rem}}
+.news-list{max-width:980px}
+.news-list article{border-top:1px solid var(--line);display:grid;grid-template-columns:140px minmax(0,1fr);gap:2rem;align-items:baseline;padding:1.85rem 0 2rem}
+.news-list time{font-size:.95rem;font-weight:620;color:var(--muted)}
+.news-list h2{font-size:clamp(1.26rem,2.1vw,1.89rem);letter-spacing:-.025em;line-height:1.2;font-weight:700;margin:0 0 .65rem;text-wrap:balance}
+.news-list p{font-size:clamp(1rem,1.3vw,1.12rem);line-height:1.6;color:#41434a;margin:0;max-width:70ch}
+@media(max-width:760px){.news-list article{grid-template-columns:1fr;gap:.55rem;padding:1.4rem 0 1.6rem}.news-list time{font-size:.9rem}}
+</style>
+</head><body>
 <a class="skip-link" href="#main">Skip to content</a><header class="site-header light-page"><nav class="nav" aria-label="Primary"><a class="brand" href="index.html">VUKSANOVIC <span>LAB</span></a><button class="menu-toggle" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><div class="nav-links"><a href="index.html">Home</a><a href="research.html">Research</a><div class="people-dropdown"><a href="people.html">People</a><button class="people-toggle" type="button" aria-label="People submenu" aria-controls="people-options" aria-expanded="false"><svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5 6 6.5 11 1.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><div id="people-options" class="people-options" hidden><a href="nemanja.html">Nemanja Vuksanovic</a><a href="people.html">Current Members</a></div></div><a href="facilities.html">Facilities</a><a href="publications.html">Publications</a><a class="active" href="news.html">News</a><a href="contact.html">Contact</a></div></nav></header>
 <main id="main">
-<section class="page-hero"><div class="container"><h1 style="grid-column:1/-1">Lab news</h1></div></section>
-<section class="section"><div class="container simple-content" style="max-width:980px">
-<article style="display:grid;grid-template-columns:140px 1fr;gap:2rem;padding:0 0 2.4rem;margin-bottom:2.4rem;border-bottom:1px solid var(--line)"><div class="section-label" style="margin:0">December 2026</div><div><h2 style="font-size:clamp(1.8rem,3vw,2.7rem);margin:0 0 .7rem">First experiments in the Vuksanovic Lab</h2><p style="margin:0">This fall, we set up the lab, welcomed our first research students, and began experiments. Photos of our <a href="facilities.html" style="text-decoration:underline;text-decoration-color:var(--magenta);text-underline-offset:3px">laboratory and equipment</a> are now available.</p></div></article>
-<article style="display:grid;grid-template-columns:140px 1fr;gap:2rem;padding:0 0 2.4rem;border-bottom:1px solid var(--line)"><div class="section-label" style="margin:0">August 2026</div><div><h2 style="font-size:clamp(1.8rem,3vw,2.7rem);margin:0 0 .7rem">The Vuksanovic Lab opens at Hofstra University</h2><p style="margin:0">Nemanja Vuksanovic joins the Department of Chemistry at Hofstra University as an Assistant Professor of Chemistry.</p></div></article>
-</div></section>
+  <div class="container news-list">
+    <h1>Lab news</h1>
+    <article>
+      <time datetime="2026-12">December 2026</time>
+      <div>
+        <h2>First experiments in the Vuksanovic Lab</h2>
+        <p>This fall, we set up <a href="facilities.html">our lab</a>, welcomed our first research students, and began experiments.</p>
+      </div>
+    </article>
+    <article>
+      <time datetime="2026-08">August 2026</time>
+      <div>
+        <h2>The Vuksanovic Lab opens at Hofstra University</h2>
+        <p>Nemanja Vuksanovic joins the Department of Chemistry at Hofstra University as an Assistant Professor of Chemistry.</p>
+      </div>
+    </article>
+  </div>
 </main>
 <footer class="site-footer"><div class="footer-grid"><div><div class="footer-brand">VUKSANOVIC LAB</div><div>Department of Chemistry, Hofstra University</div></div><div class="footer-right">Hempstead, New York<br><a href="mailto:nemanja.vuksanovic@hofstra.edu">nemanja.vuksanovic@hofstra.edu</a></div></div></footer><script src="script.js?v=20261220-1"></script></body></html>

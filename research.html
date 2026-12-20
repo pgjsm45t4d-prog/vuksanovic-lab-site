@@ -1,7 +1,117 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Research in the Vuksanovic Lab: bacterial glycoconjugate biosynthesis, flagellar glycosylation, nucleotide sugars and cell-envelope chemistry."><title>Research | Vuksanovic Lab</title><link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=9e01a638f6"><link rel="stylesheet" href="styles.css?v=20261220-1"><link rel="stylesheet" href="mobile.css?v=20261220-1"></head><body>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Research in the Vuksanovic Lab: bacterial glycoconjugate biosynthesis, flagellar glycosylation, nucleotide sugars and cell-envelope chemistry."><title>Research | Vuksanovic Lab</title><link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=9e01a638f6"><link rel="stylesheet" href="styles.css?v=20261220-1"><link rel="stylesheet" href="mobile.css?v=20261220-1">
+<style>
+.research-block .figure-card{margin:clamp(1.5rem,3vw,2.4rem) 0 0;box-shadow:none}
+.research-block .desc{max-width:68ch;margin:0}
+.diagram{display:block;cursor:zoom-in;position:relative;color:var(--navy);text-align:right}
+.diagram:focus-visible{outline:3px solid var(--navy);outline-offset:-3px}
+.diagram span{position:absolute;bottom:1rem;right:1.3rem;font-size:.875rem;font-weight:600;text-decoration:underline;text-decoration-color:var(--magenta);text-underline-offset:3px}
+.diagram:hover span,.diagram:focus-visible span{text-decoration-thickness:2px}
+@media(max-width:860px){
+  .diagram span{position:static;display:block;padding:.45rem .85rem .75rem;font-size:.825rem}
+  .research-block .figure-card figcaption{padding:.75rem .85rem;font-size:.78rem;line-height:1.45;color:var(--muted)}
+}
+html:has(#figure-viewer[open]){overflow:hidden}
+#figure-viewer{border:0;padding:0;width:min(96vw,1800px);max-width:100%;max-height:96vh;max-height:96dvh;background:#fff;color:var(--navy)}
+#figure-viewer::backdrop{background:rgba(5,6,28,.76)}
+.figure-tools{display:flex;align-items:center;gap:.25rem;padding:.25rem .5rem;border-bottom:1px solid var(--line);background:var(--paper)}
+.figure-tools button{border:0;min-width:44px;min-height:44px;background:transparent;color:inherit;cursor:pointer;font-size:1rem;font-weight:600}
+.figure-tools button[aria-label]{font-size:1.35rem}
+.figure-tools button:last-child{margin-left:auto}
+.figure-tools button:hover,.figure-tools button:focus-visible{background:#eae8e2}
+.figure-tools button:disabled{opacity:.35;cursor:default}
+.figure-window{overflow:auto;overscroll-behavior:contain;max-height:calc(96vh - 56px);max-height:calc(96dvh - 56px)}
+.figure-window img{width:100%;max-width:none;height:auto}
+</style>
+</head><body>
 <a class="skip-link" href="#main">Skip to content</a><header class="site-header light-page"><nav class="nav" aria-label="Primary"><a class="brand" href="index.html">VUKSANOVIC <span>LAB</span></a><button class="menu-toggle" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><div class="nav-links"><a href="index.html">Home</a><a class="active" href="research.html">Research</a><div class="people-dropdown"><a href="people.html">People</a><button class="people-toggle" type="button" aria-label="People submenu" aria-controls="people-options" aria-expanded="false"><svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5 6 6.5 11 1.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><div id="people-options" class="people-options" hidden><a href="nemanja.html">Nemanja Vuksanovic</a><a href="people.html">Current Members</a></div></div><a href="facilities.html">Facilities</a><a href="publications.html">Publications</a><a href="news.html">News</a><a href="contact.html">Contact</a></div></nav></header>
-<main id="main"><section class="page-hero"><div class="container"><div><h1>Research</h1></div><p>We study the molecular mechanisms of enzymes that synthesize, transfer, and modify unusual carbohydrates in bacterial glycoconjugates.</p></div></section>
-<section class="research-block"><div class="container"><h2>Unusual sugar biosynthesis and flagellar glycosylation</h2><p class="desc">Bacteria build structurally unusual monosaccharides and attach them to flagellar proteins through dedicated biosynthetic and glycosylation pathways. We study how these enzymes synthesize unusual sugars and recognize the substrates involved in flagellar glycosylation.</p><figure class="figure-card reveal"><img src="https://static.wixstatic.com/media/f7b868_c446d210736243a59dfef25946518d5f~mv2.png" alt="Simplified pseudaminic acid and legionaminic acid pathways leading to Maf-family flagellin glycosylation."><figcaption>Adapted from Anderson OH, Johnson JM, Flack EKP, et al. <em>Flagellar glycosylation with pseudaminic acids is widespread in the genus Clostridium.</em> <em>BMC Microbiology</em> 26, 574 (2026). CC BY 4.0. Simplified and redesigned.</figcaption></figure></div></section>
-<section class="research-block"><div class="container"><h2>Assembly and modification of bacterial cell-envelope glycans</h2><p class="desc">Complex bacterial glycoconjugates are assembled through multienzyme pathways that coordinate precursor synthesis, membrane-associated assembly, transport, polymerization, ligation, and chemical modification. We investigate the catalytic mechanisms and substrate specificities of enzymes in these pathways.</p><figure class="figure-card reveal"><img src="https://static.wixstatic.com/media/f7b868_b84903d574084ffda3abfe3b3379b134~mv2.png" alt="Simplified Wzx/Wzy-dependent O-antigen assembly pathway in E. coli K-12 O16."><figcaption>Adapted from Qin J, Hong Y, Morona R, Totsika M. <em>O antigen biogenesis sensitises Escherichia coli K-12 to bile salts, providing a plausible explanation for its evolutionary loss.</em> <em>PLOS Genetics</em> 19:e1010996 (2023). CC BY. Simplified and redesigned.</figcaption></figure></div></section>
-<section class="research-block"><div class="container"><h2>Donor and acceptor specificity in enzyme families</h2><p class="desc">Closely related enzymes can perform chemically similar reactions while recognizing very different substrates. We use comparative enzymology and structural biology to identify the molecular determinants of these differences in specificity.</p></div></section></main>
+<main id="main">
+  <section class="page-hero">
+    <div class="container">
+      <h1>Research</h1>
+      <p>We use enzyme kinetics and structural biology to study how bacteria build and modify glycans.</p>
+    </div>
+  </section>
+  <section class="research-block">
+    <div class="container">
+      <h2>Rare sugars and flagellar glycosylation</h2>
+      <p class="desc">Some bacteria attach pseudaminic acid or legionaminic acid to flagellin, the protein that forms the flagellar filament. We study how bacteria make these rare sugars and how glycosyltransferases recognize flagellin.</p>
+      <figure class="figure-card">
+        <a class="diagram" href="https://static.wixstatic.com/media/f7b868_c446d210736243a59dfef25946518d5f~mv2.png" aria-label="Enlarge flagellar glycosylation figure">
+          <img src="https://static.wixstatic.com/media/f7b868_c446d210736243a59dfef25946518d5f~mv2.png" alt="Simplified pseudaminic acid and legionaminic acid pathways leading to Maf-family flagellin glycosylation.">
+          <span>Enlarge figure</span>
+        </a>
+        <figcaption>Adapted from Anderson OH, Johnson JM, Flack EKP, et al. <em>Flagellar glycosylation with pseudaminic acids is widespread in the genus Clostridium.</em> <em>BMC Microbiology</em> 26, 574 (2026). CC BY 4.0. Simplified and redesigned.</figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="research-block">
+    <div class="container">
+      <h2>Bacterial cell-envelope glycans</h2>
+      <p class="desc">We study how enzymes assemble and modify glycans in the bacterial cell envelope. One example is the O antigen, a chain of repeating sugar units in lipopolysaccharide.</p>
+      <figure class="figure-card">
+        <a class="diagram" href="https://static.wixstatic.com/media/f7b868_b84903d574084ffda3abfe3b3379b134~mv2.png" aria-label="Enlarge O-antigen assembly figure">
+          <img src="https://static.wixstatic.com/media/f7b868_b84903d574084ffda3abfe3b3379b134~mv2.png" alt="Simplified Wzx/Wzy-dependent O-antigen assembly pathway in E. coli K-12 O16.">
+          <span>Enlarge figure</span>
+        </a>
+        <figcaption>Adapted from Qin J, Hong Y, Morona R, Totsika M. <em>O antigen biogenesis sensitises Escherichia coli K-12 to bile salts, providing a plausible explanation for its evolutionary loss.</em> <em>PLOS Genetics</em> 19:e1010996 (2023). CC BY. Simplified and redesigned.</figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="research-block">
+    <div class="container">
+      <h2>Enzyme specificity</h2>
+      <p class="desc">How do glycosyltransferases distinguish between sugars that differ at a single stereocenter? We compare the structures and kinetics of related enzymes to understand how they select both the sugar donor and the acceptor.</p>
+    </div>
+  </section>
+</main>
+<dialog id="figure-viewer" aria-label="Enlarged research figure">
+  <div class="figure-tools">
+    <button type="button" aria-label="Zoom out">−</button>
+    <button type="button" aria-label="Zoom in">+</button>
+    <button type="button">Fit</button>
+    <button type="button" autofocus>Close</button>
+  </div>
+  <div class="figure-window" tabindex="0" role="region" aria-label="Scrollable figure"></div>
+</dialog>
+<script>
+(() => {
+  const dialog = document.getElementById('figure-viewer');
+  if (!dialog.showModal) return;
+  const pane = dialog.querySelector('.figure-window');
+  const [smaller, larger, fit, close] = dialog.querySelectorAll('button');
+  const image = new Image();
+  pane.append(image);
+
+  function resize(width) {
+    const oldWidth = image.offsetWidth || 1;
+    const newWidth = Math.max(pane.clientWidth, Math.min(4400, Math.round(width)));
+    const centerX = pane.scrollLeft + pane.clientWidth / 2;
+    const centerY = pane.scrollTop + pane.clientHeight / 2;
+    image.style.width = newWidth + 'px';
+    pane.scrollLeft = centerX * newWidth / oldWidth - pane.clientWidth / 2;
+    pane.scrollTop = centerY * newWidth / oldWidth - pane.clientHeight / 2;
+    smaller.disabled = newWidth <= pane.clientWidth;
+    larger.disabled = newWidth >= 4400;
+  }
+  smaller.onclick = () => resize(image.offsetWidth / 1.4);
+  larger.onclick = () => resize(image.offsetWidth * 1.4);
+  fit.onclick = () => resize(pane.clientWidth);
+  close.onclick = () => dialog.close();
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+  document.querySelectorAll('.diagram').forEach(link => {
+    link.setAttribute('aria-haspopup', 'dialog');
+    link.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      image.alt = link.querySelector('img').alt;
+      image.src = link.href;
+      dialog.showModal();
+      resize(Math.max(1450, pane.clientWidth));
+      pane.scrollTo(0, 0);
+    });
+  });
+})();
+</script>
 <footer class="site-footer"><div class="footer-grid"><div><div class="footer-brand">VUKSANOVIC LAB</div><div>Department of Chemistry, Hofstra University</div></div><div class="footer-right">Hempstead, New York<br><a href="mailto:nemanja.vuksanovic@hofstra.edu">nemanja.vuksanovic@hofstra.edu</a></div></div></footer><script src="script.js?v=20261220-1"></script></body></html>
