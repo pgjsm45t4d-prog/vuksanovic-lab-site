@@ -1,12 +1,12 @@
 const mobileStyles = document.createElement('link');
 mobileStyles.rel = 'stylesheet';
-mobileStyles.href = 'mobile.css';
+mobileStyles.href = 'mobile.css?v=20261220-1';
 document.head.appendChild(mobileStyles);
 
 if (window.location.pathname.endsWith('publications.html')) {
   const pubStyles = document.createElement('link');
   pubStyles.rel = 'stylesheet';
-  pubStyles.href = 'publications.css';
+  pubStyles.href = 'publications.css?v=20261220-1';
   document.head.appendChild(pubStyles);
 }
 

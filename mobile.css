@@ -9,13 +9,12 @@
   .section { padding:56px 16px; }
   .page-hero { padding:108px 16px 48px; }
   .page-hero .container { gap:1rem; }
-  .page-hero h1 { font-size:clamp(2.35rem,12vw,3.5rem); line-height:.98; }
+  .page-hero h1 { font-size:clamp(2rem,8vw,3rem); line-height:1.08; }
   .page-hero p { font-size:1rem; line-height:1.5; }
 
   .research-block { padding:54px 16px 58px; }
-  .research-block h2 { font-size:clamp(1.9rem,9vw,2.8rem); line-height:1.02; margin-bottom:1rem; }
+  .research-block h2 { font-size:clamp(1.6rem,5.8vw,2.2rem); line-height:1.15; margin-bottom:1rem; }
   .research-block .desc { font-size:.98rem; line-height:1.52; }
-  .research-number { font-size:.66rem; line-height:1.35; letter-spacing:.13em; margin-bottom:1rem; }
   .figure-card { margin-top:1.45rem; box-shadow:0 14px 36px rgba(29,25,74,.07); }
   .figure-card img { width:100%; height:auto; }
   .figure-card figcaption { font-size:.56rem; line-height:1.32; padding:.5rem .65rem .58rem; color:#777a82; }
@@ -24,7 +23,7 @@
   .people-layout { gap:28px; }
   .people-layout .pi-photo { width:100%; max-width:none; aspect-ratio:4/3; }
   .people-layout .pi-photo img { object-position:center 36%; }
-  .bio h1 { font-size:clamp(2.45rem,12vw,3.7rem); line-height:.96; }
+  .bio h1 { font-size:clamp(2rem,8vw,3rem); line-height:1.08; }
   .bio .role { font-size:1.08rem; margin-top:1rem; }
   .bio .institution { font-size:.96rem; margin-bottom:1.5rem; }
   .bio p { font-size:1rem; line-height:1.6; }
@@ -51,8 +50,8 @@
   .section { padding:48px 14px; }
   .page-hero { padding:94px 14px 40px; }
   .research-block { padding:48px 14px 52px; }
-  .section-label { font-size:.64rem; letter-spacing:.14em; }
-  .research-block h2 { font-size:clamp(1.82rem,8.6vw,2.5rem); }
+  .section-label { font-size:.9rem; letter-spacing:normal; }
+  .research-block h2 { font-size:clamp(1.55rem,6vw,2rem); }
   .research-block .desc { font-size:.95rem; line-height:1.5; }
   .figure-card { margin-top:1.25rem; }
   .figure-card figcaption { font-size:.52rem; line-height:1.28; padding:.45rem .58rem .5rem; }

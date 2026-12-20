@@ -23,7 +23,7 @@ body.home-page .hero-bg { transform:none; }
     padding:0 0 max(46px,calc(env(safe-area-inset-bottom) + 28px));
     margin:0 auto;
   }
-  body.home-page .eyebrow{font-size:.68rem;letter-spacing:.16em;margin-bottom:.85rem}
+  body.home-page .eyebrow{font-size:.85rem;letter-spacing:normal;margin-bottom:.85rem}
   body.home-page .hero h1{font-size:clamp(3rem,13.8vw,4.25rem);line-height:.9;letter-spacing:-.045em;max-width:100%}
   body.home-page .hero-subtitle{font-size:clamp(1.05rem,5vw,1.35rem);line-height:1.2;margin-top:1.15rem;max-width:19rem}
 }
