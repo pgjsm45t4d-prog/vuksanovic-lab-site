@@ -1,0 +1,251 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1325 515" width="1325" height="515" role="img" aria-labelledby="title desc">
+<title id="title">O-antigen assembly in E. coli O16</title>
+<desc id="desc">O16 repeat assembly begins on undecaprenyl phosphate on the cytoplasmic side of the inner membrane. Wzx flips repeat units. Wzy polymerizes them and WaaL transfers the O antigen to lipid A–core. The dashed arrow groups several steps. Adapted from Qin et al., PLOS Genetics (2023), Fig. 1B, https://doi.org/10.1371/journal.pgen.1010996, CC BY, https://creativecommons.org/licenses/by/4.0/.</desc>
+<defs>
+<g id="lipid">
+<path d="M-3 2v9l2 6v11M3 2v26" fill="none" stroke="#C2D2E5" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="0" cy="0" r="6.9" fill="#A9BFDA" stroke="white" stroke-width="0"/>
+</g>
+<g id="repeat">
+<rect x="-17" y="-10.5" width="34" height="21" rx="4.6" fill="#BA165D"/>
+</g>
+<g id="chain">
+<path d="M0 0v-93" fill="none" stroke="#131D38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<use xlink:href="#repeat" transform="translate(0 0) "/>
+<use xlink:href="#repeat" transform="translate(0 -31) "/>
+<use xlink:href="#repeat" transform="translate(0 -62) "/>
+<use xlink:href="#repeat" transform="translate(0 -93) "/>
+</g>
+<g id="mono">
+<path d="M0 4l-5 8 8 8 -8 8 8 8 -8 8 8 8" fill="none" stroke="#14578D" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="0" cy="0" r="7.6" fill="#14578D" stroke="white" stroke-width="1.25"/>
+</g>
+<g id="first">
+<path d="M0 4l-5 8 8 8 -8 8 8 8 -8 8 8 8" fill="none" stroke="#14578D" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M0 0V-44" fill="none" stroke="#131D38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="0" cy="0" r="7.6" fill="#14578D" stroke="white" stroke-width="1.25"/>
+<circle cx="0" cy="-18" r="7.6" fill="#14578D" stroke="white" stroke-width="1.25"/>
+<rect x="-10.5" y="-54.5" width="21" height="21" rx="1" fill="#1262AD"/>
+</g>
+<g id="single">
+<path d="M0 4l-5 8 8 8 -8 8 8 8 -8 8 8 8" fill="none" stroke="#14578D" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M0 0V-44" fill="none" stroke="#131D38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="0" cy="0" r="7.6" fill="#14578D" stroke="white" stroke-width="1.25"/>
+<circle cx="0" cy="-18" r="7.6" fill="#14578D" stroke="white" stroke-width="1.25"/>
+<use xlink:href="#repeat" transform="translate(0 -44) "/>
+</g>
+<g id="poly">
+<path d="M0 4l-5 8 8 8 -8 8 8 8 -8 8 8 8" fill="none" stroke="#14578D" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M0 0V-44" fill="none" stroke="#131D38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="0" cy="0" r="7.6" fill="#14578D" stroke="white" stroke-width="1.25"/>
+<circle cx="0" cy="-18" r="7.6" fill="#14578D" stroke="white" stroke-width="1.25"/>
+<use xlink:href="#chain" transform="translate(0 -44) "/>
+</g>
+<g id="lps">
+<path d="M0 0V-79M0 -34l-18 -11" fill="none" stroke="#007476" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-25 2v14l-3 9 3 10v16" fill="none" stroke="#007476" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-15 2v14l-3 9 3 10v16" fill="none" stroke="#007476" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-5 2v14l-3 9 3 10v16" fill="none" stroke="#007476" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M5 2v14l-3 9 3 10v16" fill="none" stroke="#007476" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M15 2v14l-3 9 3 10v16" fill="none" stroke="#007476" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M25 2v14l-3 9 3 10v16" fill="none" stroke="#007476" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="-31" y="-8" width="62" height="16" rx="5" fill="#007476"/>
+<circle cx="0" cy="-18" r="8" fill="#007476" stroke="white" stroke-width="1"/>
+<circle cx="0" cy="-36" r="8" fill="#007476" stroke="white" stroke-width="1"/>
+<circle cx="0" cy="-54" r="8" fill="#007476" stroke="white" stroke-width="1"/>
+<circle cx="-18" cy="-44" r="8" fill="#007476" stroke="white" stroke-width="1"/>
+<use xlink:href="#chain" transform="translate(0 -79) "/>
+</g>
+<g id="flippase">
+<rect x="-52" y="-51" width="104" height="102" rx="24" fill="#CEE8EB"/>
+<rect x="-44" y="-61" width="34" height="122" rx="16" fill="#007476"/>
+<rect x="10" y="-61" width="34" height="122" rx="16" fill="#007476"/>
+</g>
+</defs>
+<rect x="0" y="0" width="1325" height="515" rx="0" fill="#fff"/>
+<g font-family="Inter, Helvetica Neue, Arial, sans-serif">
+<g transform="translate(0 280) ">
+<use xlink:href="#lipid" transform="translate(50 -34) "/>
+<use xlink:href="#lipid" transform="translate(50 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(67 -34) "/>
+<use xlink:href="#lipid" transform="translate(67 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(84 -34) "/>
+<use xlink:href="#lipid" transform="translate(101 -34) "/>
+<use xlink:href="#lipid" transform="translate(101 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(118 -34) "/>
+<use xlink:href="#lipid" transform="translate(118 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(135 -34) "/>
+<use xlink:href="#lipid" transform="translate(135 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(152 -34) "/>
+<use xlink:href="#lipid" transform="translate(152 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(169 -34) "/>
+<use xlink:href="#lipid" transform="translate(169 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(186 -34) "/>
+<use xlink:href="#lipid" transform="translate(186 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(203 -34) "/>
+<use xlink:href="#lipid" transform="translate(203 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(220 -34) "/>
+<use xlink:href="#lipid" transform="translate(220 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(237 -34) "/>
+<use xlink:href="#lipid" transform="translate(237 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(254 -34) "/>
+<use xlink:href="#lipid" transform="translate(254 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(271 -34) "/>
+<use xlink:href="#lipid" transform="translate(271 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(288 -34) "/>
+<use xlink:href="#lipid" transform="translate(288 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(305 -34) "/>
+<use xlink:href="#lipid" transform="translate(322 -34) "/>
+<use xlink:href="#lipid" transform="translate(322 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(339 -34) "/>
+<use xlink:href="#lipid" transform="translate(339 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(356 -34) "/>
+<use xlink:href="#lipid" transform="translate(356 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(373 -34) "/>
+<use xlink:href="#lipid" transform="translate(373 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(390 -34) "/>
+<use xlink:href="#lipid" transform="translate(390 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(407 -34) "/>
+<use xlink:href="#lipid" transform="translate(407 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(424 -34) "/>
+<use xlink:href="#lipid" transform="translate(424 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(441 -34) "/>
+<use xlink:href="#lipid" transform="translate(441 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(458 -34) "/>
+<use xlink:href="#lipid" transform="translate(458 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(475 -34) "/>
+<use xlink:href="#lipid" transform="translate(475 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(492 -34) "/>
+<use xlink:href="#lipid" transform="translate(492 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(509 -34) "/>
+<use xlink:href="#lipid" transform="translate(526 -34) "/>
+<use xlink:href="#lipid" transform="translate(526 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(543 -34) "/>
+<use xlink:href="#lipid" transform="translate(543 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(560 -34) "/>
+<use xlink:href="#lipid" transform="translate(560 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(696 -34) "/>
+<use xlink:href="#lipid" transform="translate(696 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(713 -34) "/>
+<use xlink:href="#lipid" transform="translate(713 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(730 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(747 -34) "/>
+<use xlink:href="#lipid" transform="translate(747 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(764 -34) "/>
+<use xlink:href="#lipid" transform="translate(764 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(781 -34) "/>
+<use xlink:href="#lipid" transform="translate(781 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(798 -34) "/>
+<use xlink:href="#lipid" transform="translate(798 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(815 -34) "/>
+<use xlink:href="#lipid" transform="translate(815 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(832 -34) "/>
+<use xlink:href="#lipid" transform="translate(832 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(849 -34) "/>
+<use xlink:href="#lipid" transform="translate(849 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(866 -34) "/>
+<use xlink:href="#lipid" transform="translate(866 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(883 -34) "/>
+<use xlink:href="#lipid" transform="translate(883 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(900 -34) "/>
+<use xlink:href="#lipid" transform="translate(900 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(917 -34) "/>
+<use xlink:href="#lipid" transform="translate(917 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(934 -34) "/>
+<use xlink:href="#lipid" transform="translate(934 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(951 -34) "/>
+<use xlink:href="#lipid" transform="translate(951 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(968 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(985 -34) "/>
+<use xlink:href="#lipid" transform="translate(985 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(1002 -34) "/>
+<use xlink:href="#lipid" transform="translate(1002 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(1019 -34) "/>
+<use xlink:href="#lipid" transform="translate(1019 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(1036 -34) "/>
+<use xlink:href="#lipid" transform="translate(1036 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(1053 -34) "/>
+<use xlink:href="#lipid" transform="translate(1053 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(1070 -34) "/>
+<use xlink:href="#lipid" transform="translate(1070 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(1087 -34) "/>
+<use xlink:href="#lipid" transform="translate(1087 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(1104 -34) "/>
+<use xlink:href="#lipid" transform="translate(1104 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(1121 -34) "/>
+<use xlink:href="#lipid" transform="translate(1121 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(1138 -34) "/>
+<use xlink:href="#lipid" transform="translate(1138 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(1155 -34) "/>
+<use xlink:href="#lipid" transform="translate(1155 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(1172 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(1189 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(1206 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(1223 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(1240 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(1257 -34) "/>
+<use xlink:href="#lipid" transform="translate(1257 34) rotate(180)"/>
+<use xlink:href="#lipid" transform="translate(1274 -34) "/>
+<use xlink:href="#lipid" transform="translate(1274 34) rotate(180)"/>
+</g>
+<text x="44" y="66" text-anchor="start" font-weight="500" font-size="22" fill="#455978" >Periplasm</text>
+<text x="44" y="489" text-anchor="start" font-weight="500" font-size="22" fill="#455978" >Cytoplasm</text>
+<use xlink:href="#mono" transform="translate(88 314) rotate(180)"/>
+<use xlink:href="#first" transform="translate(309 314) rotate(180)"/>
+<use xlink:href="#single" transform="translate(513 314) rotate(180)"/>
+<use xlink:href="#flippase" transform="translate(623 280) "/>
+<use xlink:href="#single" transform="translate(733 246) "/>
+<use xlink:href="#poly" transform="translate(971 246) "/>
+<use xlink:href="#lps" transform="translate(1209 246) "/>
+<path d="M88 331V337Q88 358 109 358H268" fill="none" stroke="#131D38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(278 358) rotate(0)">
+<path d="M-14 -5.8 L0 0 L-14 5.8 Z" fill="#131D38" stroke="#131D38" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<path d="M337 358 H468" fill="none" stroke="#131D38" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 8"/>
+<g transform="translate(479 358) rotate(0)">
+<path d="M-14 -5.8 L0 0 L-14 5.8 Z" fill="#131D38" stroke="#131D38" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="186" y="347" text-anchor="middle" font-weight="710" font-size="23" fill="#131D38" >WecA</text>
+<text x="406" y="347" text-anchor="middle" font-weight="520" font-size="20" fill="#455978" >Assembly</text>
+<text x="88" y="410" text-anchor="middle" font-weight="660" font-size="22" fill="#14578D" >C<tspan dy="4" font-size="72%">55</tspan><tspan dy="-4">–P</tspan>
+</text>
+<text x="88" y="439" text-anchor="middle" font-weight="510" font-size="19" fill="#455978" >Lipid carrier</text>
+<text x="309" y="410" text-anchor="middle" font-weight="660" font-size="22" fill="#14578D" >C<tspan dy="4" font-size="72%">55</tspan><tspan dy="-4">–PP–GlcNAc</tspan>
+</text>
+<text x="510" y="410" text-anchor="middle" font-weight="670" font-size="22" fill="#BA165D" >O16 repeat</text>
+<text x="510" y="439" text-anchor="middle" font-weight="510" font-size="19" fill="#14578D" >on C<tspan dy="4" font-size="72%">55</tspan><tspan dy="-4">–PP</tspan>
+</text>
+<path d="M546 358H592Q623 358 623 327V233Q623 202 654 202H689" fill="none" stroke="#131D38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(700 202) rotate(0)">
+<path d="M-14 -5.8 L0 0 L-14 5.8 Z" fill="#131D38" stroke="#131D38" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="625" y="410" text-anchor="middle" font-weight="700" font-size="25" fill="#131D38" >Wzx</text>
+<text x="625" y="439" text-anchor="middle" font-weight="500" font-size="20" fill="#455978" >Flipping</text>
+<text x="733" y="109" text-anchor="middle" font-weight="660" font-size="21" fill="#BA165D" >O16 repeat</text>
+<path d="M733 121V180" fill="none" stroke="#455978" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M766 185 H927" fill="none" stroke="#131D38" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(938 185) rotate(0)">
+<path d="M-14 -5.8 L0 0 L-14 5.8 Z" fill="#131D38" stroke="#131D38" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="852" y="136" text-anchor="middle" font-weight="730" font-size="26" fill="#131D38" >Wzy</text>
+<text x="852" y="165" text-anchor="middle" font-weight="510" font-size="20" fill="#455978" >Polymerization</text>
+<path d="M1004 185 H1155" fill="none" stroke="#131D38" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(1166 185) rotate(0)">
+<path d="M-14 -5.8 L0 0 L-14 5.8 Z" fill="#131D38" stroke="#131D38" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="1088" y="136" text-anchor="middle" font-weight="730" font-size="26" fill="#131D38" >WaaL</text>
+<text x="1088" y="165" text-anchor="middle" font-weight="510" font-size="20" fill="#455978" >Ligation</text>
+<text x="971" y="61" text-anchor="middle" font-weight="670" font-size="22" fill="#131D38" >O antigen</text>
+<path d="M971 73v18" fill="none" stroke="#455978" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+<text x="1209" y="43" text-anchor="middle" font-weight="680" font-size="22" fill="#131D38" >Smooth LPS</text>
+<path d="M1182 210H1159" fill="none" stroke="#007476" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+<text x="1149" y="215" text-anchor="end" font-weight="600" font-size="19" fill="#007476" >Lipid A + core</text>
+<text x="1278" y="361" text-anchor="end" font-weight="500" font-size="20" fill="#455978" >Inner membrane</text>
+<circle cx="786" cy="419" r="7.5" fill="#14578D" stroke="white" stroke-width="0"/>
+<text x="805" y="426" text-anchor="start" font-weight="530" font-size="20" fill="#131D38" >Phosphate</text>
+<rect x="948" y="409" width="20" height="20" rx="1" fill="#1262ad"/>
+<text x="980" y="426" text-anchor="start" font-weight="530" font-size="20" fill="#131D38" >GlcNAc</text>
+<use xlink:href="#repeat" transform="translate(1104 419) "/>
+<text x="1134" y="426" text-anchor="start" font-weight="530" font-size="20" fill="#131D38" >O16 repeat unit</text>
+</g>
+</svg>

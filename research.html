@@ -54,11 +54,14 @@ html:has(#figure-viewer[open]){overflow:hidden}
       <h2>Bacterial cell-envelope glycans</h2>
       <p class="desc">We study how enzymes assemble and modify glycans in the bacterial cell envelope. One example is the O antigen, a chain of repeating sugar units in lipopolysaccharide.</p>
       <figure class="figure-card">
-        <a class="diagram" href="https://static.wixstatic.com/media/f7b868_b84903d574084ffda3abfe3b3379b134~mv2.png" aria-label="Enlarge O-antigen assembly figure">
-          <img src="https://static.wixstatic.com/media/f7b868_b84903d574084ffda3abfe3b3379b134~mv2.png" alt="Simplified Wzx/Wzy-dependent O-antigen assembly pathway in E. coli K-12 O16.">
+        <a class="diagram" href="assets/o-antigen.svg" aria-label="Enlarge O-antigen assembly figure">
+          <picture>
+            <source media="(max-width:720px)" srcset="assets/o-antigen-mobile.svg" width="470" height="850">
+            <img src="assets/o-antigen.svg" width="1325" height="515" alt="An O16 repeat unit forms on a lipid carrier on the cytoplasmic face of the inner membrane. Wzx flips it to the periplasmic face, where Wzy joins repeat units into a chain. WaaL transfers the chain to lipid A–core to form smooth LPS.">
+          </picture>
           <span>Enlarge figure</span>
         </a>
-        <figcaption>Adapted from Qin J, Hong Y, Morona R, Totsika M. <em>O antigen biogenesis sensitises Escherichia coli K-12 to bile salts, providing a plausible explanation for its evolutionary loss.</em> <em>PLOS Genetics</em> 19:e1010996 (2023). CC BY. Simplified and redesigned.</figcaption>
+        <figcaption>O-antigen assembly in <em>E. coli</em> O16. The dashed arrow combines several reactions. Wzz regulates the length of the chain formed by Wzy. Adapted and simplified from <a href="https://doi.org/10.1371/journal.pgen.1010996">Qin et al., <em>PLOS Genetics</em> (2023), Fig. 1B</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption>
       </figure>
     </div>
   </section>
