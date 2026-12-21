@@ -3,20 +3,21 @@ body.home-page main { height:100dvh; overflow:hidden; }
 body.home-page .home-hero { height:100dvh; min-height:100dvh; }
 body.home-page .hero::after { display:none; }
 body.home-page .hero-inner { padding:110px 0 72px; }
-body.home-page .hero-bg { transform:none; }
+/* Glycosylated PilA4 from the T. thermophilus pilus (PDB 8QQD), shown in an illustrative bilayer. */
+body.home-page .hero-bg { transform:none; background-position:42% 16%; }
 @media (max-height:700px) and (min-width:861px){
   body.home-page .hero-inner{padding:96px 0 48px}
   body.home-page .hero h1{font-size:clamp(3.6rem,8vw,6.8rem)}
   body.home-page .hero-subtitle{margin-top:1.25rem;font-size:clamp(1.1rem,2vw,1.65rem)}
   body.home-page .eyebrow{margin-bottom:.9rem}
 }
-@media (max-width:860px){
+@media (max-width:860px), (orientation:portrait){
   html,body.home-page{height:100dvh;min-height:100dvh}
   body.home-page main{height:100dvh;min-height:100dvh}
   body.home-page .home-hero{height:100dvh;min-height:100dvh;align-items:flex-end}
   body.home-page .hero-bg{
-    background-image:linear-gradient(180deg,rgba(5,8,39,.28) 0%,rgba(5,8,39,.35) 34%,rgba(5,8,39,.88) 76%,rgba(5,8,39,.97) 100%),url('https://static.wixstatic.com/media/f7b868_eec6115612794b22b2e714ac04f7f9d2~mv2.png');
-    background-position:66% center;
+    background-image:linear-gradient(180deg,rgba(5,8,39,.28) 0%,rgba(5,8,39,.35) 34%,rgba(5,8,39,.88) 76%,rgba(5,8,39,.97) 100%),var(--hero-art);
+    background-position:67% 20%;
   }
   body.home-page .hero-inner{
     width:calc(100% - 40px);
@@ -26,6 +27,14 @@ body.home-page .hero-bg { transform:none; }
   body.home-page .eyebrow{font-size:.85rem;letter-spacing:normal;margin-bottom:.85rem}
   body.home-page .hero h1{font-size:clamp(3rem,13.8vw,4.25rem);line-height:.9;letter-spacing:-.045em;max-width:100%}
   body.home-page .hero-subtitle{font-size:clamp(1.05rem,5vw,1.35rem);line-height:1.2;margin-top:1.15rem;max-width:19rem}
+}
+@media (orientation:portrait){
+  /* Keep the glycans and horizon in view above the text on narrow screens. */
+  body.home-page .hero-bg{
+    height:min(84dvh,150vw);
+    background-image:linear-gradient(180deg,rgba(5,8,39,.42),rgba(5,8,39,.03) 18%,rgba(5,8,39,.05) 57%,var(--navy) 100%),var(--hero-art);
+    background-position:78% center;
+  }
 }
 @media (max-width:390px){
   body.home-page .hero-inner{width:calc(100% - 32px)}
