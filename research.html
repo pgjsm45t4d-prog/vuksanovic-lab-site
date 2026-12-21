@@ -5,6 +5,8 @@
 .diagram{display:block;cursor:zoom-in;position:relative;color:var(--navy);text-align:right}
 .diagram:focus-visible{outline:3px solid var(--navy);outline-offset:-3px}
 .diagram span{position:absolute;bottom:1rem;right:1.3rem;font-size:.875rem;font-weight:600;text-decoration:underline;text-decoration-color:var(--magenta);text-underline-offset:3px}
+.diagram picture{display:block}
+.diagram picture + span{position:static;display:block;padding:0 1.3rem .85rem}
 .diagram:hover span,.diagram:focus-visible span{text-decoration-thickness:2px}
 @media(max-width:860px){
   .diagram span{position:static;display:block;padding:.45rem .85rem .75rem;font-size:.825rem}
@@ -36,11 +38,14 @@ html:has(#figure-viewer[open]){overflow:hidden}
       <h2>Rare sugars and flagellar glycosylation</h2>
       <p class="desc">Some bacteria attach pseudaminic acid or legionaminic acid to flagellin, the protein that forms the flagellar filament. We study how bacteria make these rare sugars and how glycosyltransferases recognize flagellin.</p>
       <figure class="figure-card">
-        <a class="diagram" href="https://static.wixstatic.com/media/f7b868_c446d210736243a59dfef25946518d5f~mv2.png" aria-label="Enlarge flagellar glycosylation figure">
-          <img src="https://static.wixstatic.com/media/f7b868_c446d210736243a59dfef25946518d5f~mv2.png" alt="Simplified pseudaminic acid and legionaminic acid pathways leading to Maf-family flagellin glycosylation.">
+        <a class="diagram" href="assets/flagellin.webp" aria-label="Enlarge flagellar glycosylation figure">
+          <picture>
+            <source media="(max-width:720px)" srcset="assets/flagellin-mobile.webp" width="1264" height="2534">
+            <img src="assets/flagellin.webp" width="2592" height="1320" alt="CMP-Pse5Ac7Ac and CMP-Leg5Ac7Ac have opposite configurations at C5, C7 and C8. Pink pseudaminic acid cores cluster on the outer domain of a blue FlaA subunit and cover the surface of the assembled flagellar filament.">
+          </picture>
           <span>Enlarge figure</span>
         </a>
-        <figcaption>Adapted from Anderson OH, Johnson JM, Flack EKP, et al. <em>Flagellar glycosylation with pseudaminic acids is widespread in the genus Clostridium.</em> <em>BMC Microbiology</em> 26, 574 (2026). CC BY 4.0. Simplified and redesigned.</figcaption>
+        <figcaption>CMP-Pse5Ac7Ac and CMP-Leg5Ac7Ac differ at C5, C7 and C8. Pink marks the O-linked pseudaminic acid cores on <em>Campylobacter jejuni</em> FlaA (G508A). The side view of the filament highlights one subunit in blue. <a href="https://www.rcsb.org/structure/6X80">PDB 6X80</a> · <a href="https://doi.org/10.1073/pnas.2010996117">Kreutzberger et al., <em>PNAS</em> (2020)</a></figcaption>
       </figure>
     </div>
   </section>
@@ -105,10 +110,11 @@ html:has(#figure-viewer[open]){overflow:hidden}
     link.addEventListener('click', event => {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
-      image.alt = link.querySelector('img').alt;
-      image.src = link.href;
+      const preview = link.querySelector('img');
+      image.alt = preview.alt;
+      image.src = preview.currentSrc || link.href;
       dialog.showModal();
-      resize(Math.max(1450, pane.clientWidth));
+      resize(image.src === link.href ? Math.max(1450, pane.clientWidth) : pane.clientWidth);
       pane.scrollTo(0, 0);
     });
   });
