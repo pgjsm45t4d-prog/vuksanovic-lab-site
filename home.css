@@ -5,9 +5,12 @@ body.home-page .hero::after { display:none; }
 body.home-page .hero-inner { padding:110px 0 72px; }
 /* Glycosylated PilA4 from the T. thermophilus pilus (PDB 8QQD), shown in an illustrative bilayer. */
 body.home-page .hero-bg { transform:none; background-position:42% 16%; }
+@media (min-width:861px) and (orientation:landscape){
+  body.home-page .hero h1{font-size:min(7.25vw,5.95rem);letter-spacing:-.038em}
+  body.home-page .hero-subtitle{max-width:min(16em,42vw)}
+}
 @media (max-height:700px) and (min-width:861px){
   body.home-page .hero-inner{padding:96px 0 48px}
-  body.home-page .hero h1{font-size:clamp(3.6rem,8vw,6.8rem)}
   body.home-page .hero-subtitle{margin-top:1.25rem;font-size:clamp(1.1rem,2vw,1.65rem)}
   body.home-page .eyebrow{margin-bottom:.9rem}
 }
