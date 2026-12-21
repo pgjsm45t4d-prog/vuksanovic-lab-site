@@ -7,6 +7,8 @@
 .diagram span{position:absolute;bottom:1rem;right:1.3rem;font-size:.875rem;font-weight:600;text-decoration:underline;text-decoration-color:var(--magenta);text-underline-offset:3px}
 .diagram picture{display:block}
 .diagram picture + span{position:static;display:block;padding:0 1.3rem .85rem}
+.diagram[data-detail] picture{padding:clamp(14px,2.6vw,34px) clamp(12px,3vw,40px) .7rem}
+.figure-credit{display:block;margin-top:.35rem}
 .diagram:hover span,.diagram:focus-visible span{text-decoration-thickness:2px}
 @media(max-width:860px){
   .diagram span{position:static;display:block;padding:.45rem .85rem .75rem;font-size:.825rem}
@@ -69,6 +71,17 @@ html:has(#figure-viewer[open]){overflow:hidden}
     <div class="container">
       <h2>Enzyme specificity</h2>
       <p class="desc">How do glycosyltransferases distinguish between sugars that differ at a single stereocenter? We compare the structures and kinetics of related enzymes to understand how they select both the sugar donor and the acceptor.</p>
+      <figure class="figure-card">
+        <a class="diagram" data-detail="right" href="assets/pgla-bsha-figure-8.jpg" aria-label="Enlarge the PglA and BshA structural comparison">
+          <picture>
+            <img src="assets/pgla-bsha-figure-8.jpg" width="1775" height="685" loading="lazy" alt="Superposed structures of PglA in slate blue and BshA in tan. The close-up shows how the two donor-binding loops position their backbone carbonyl groups relative to the sugars.">
+          </picture>
+          <span>Enlarge figure</span>
+        </a>
+        <figcaption><em>Campylobacter concisus</em> PglA (blue) prefers UDP-GalNAc, whereas <em>Staphylococcus aureus</em> BshA (tan) uses UDP-GlcNAc. The two donors differ only in the orientation of the hydroxyl group at C4.
+          <span class="figure-credit">Figure 8 from <a href="https://doi.org/10.1002/pro.4848">Vuksanovic, Clasman, Imperiali &amp; Allen, <em>Protein Science</em> 33, e4848 (2024)</a>. © 2023 The Protein Society.</span>
+        </figcaption>
+      </figure>
     </div>
   </section>
 </main>
@@ -117,8 +130,10 @@ html:has(#figure-viewer[open]){overflow:hidden}
       image.alt = preview.alt;
       image.src = preview.currentSrc || link.href;
       dialog.showModal();
-      resize(image.src === link.href ? Math.max(1450, pane.clientWidth) : pane.clientWidth);
-      pane.scrollTo(0, 0);
+      const detail = link.dataset.detail === 'right' && pane.clientWidth < 740;
+      const initialWidth = image.src === link.href ? Math.max(1450, pane.clientWidth) : pane.clientWidth;
+      resize(detail ? pane.clientWidth * 2 : initialWidth);
+      pane.scrollTo(detail ? pane.scrollWidth : 0, 0);
     });
   });
 })();
