@@ -143,7 +143,8 @@ figcaption a{text-decoration:underline;text-decoration-color:rgba(242,44,147,.45
 .profile.has-photo{grid-template-columns:minmax(0,1fr) 126px;column-gap:2.2rem}
 .profile.has-photo>div{grid-column:1;grid-row:1}
 .profile.has-photo>.portrait{grid-column:2;grid-row:1}
-.profile h2{font-size:1.25rem;line-height:1.25;letter-spacing:-.018em;font-weight:690;margin:0 0 .5rem}
+.profile h2{font-size:1.25rem;line-height:1.25;letter-spacing:-.018em;font-weight:690;margin:0 0 .2rem}
+.profile-role{font-size:.9rem;font-weight:600;line-height:1.4;color:var(--muted);margin:0 0 .6rem}
 .profile-bio{font-size:1rem;line-height:1.6;color:#34363c;margin:0;max-width:68ch}
 .portrait{width:100%;height:auto;display:block}
 @media(max-width:860px){.section.member-section{padding-top:112px}}
